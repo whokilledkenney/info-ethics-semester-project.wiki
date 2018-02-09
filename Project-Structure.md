@@ -2,7 +2,7 @@
 
 1. [Research Questions](https://github.com/whokilledkenney/info-ethics-semester-project/wiki/Project-Structure#research-questions)
 
-2. Variables
+2. [Variables](https://github.com/whokilledkenney/info-ethics-semester-project/wiki/Project-Structure#variables)
 
 3. Data Collection
 
@@ -23,9 +23,14 @@
 
 ## Variables
 
-* Comments
+* **Comments**
    * news articles/reports
    * Twitter
    * Facebook
    * Youtube
 
+* **Types of reports**
+   * Public reactions to online harassment vs. doxxing vs. revenge porn
+
+* **Consequences**
+   * Real-life outcomes (i.e. danger; emotional distress) compared to response
