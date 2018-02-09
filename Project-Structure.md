@@ -2,6 +2,9 @@
 
 1. Research Questions
 
+* How does the public react to reports of female gamer harassment?
+* How does the public react to reports of "doxxing"?
+
 2. Variables
 
 3. Data Collection
