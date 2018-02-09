@@ -4,7 +4,7 @@
 
 2. [Variables](https://github.com/whokilledkenney/info-ethics-semester-project/wiki/Project-Structure#variables)
 
-3. Data Collection
+3. [Data Collection](https://github.com/whokilledkenney/info-ethics-semester-project/wiki/Project-Proposal#data-collection)
 
 4. Data analysis
 
