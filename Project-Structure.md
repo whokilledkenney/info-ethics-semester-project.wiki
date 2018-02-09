@@ -1,6 +1,6 @@
 # Table of Contents
 
-1. Research Questions
+1. [Research Questions](https://github.com/whokilledkenney/info-ethics-semester-project/wiki/Project-Structure#research-questions)
 
 2. Variables
 
@@ -12,7 +12,9 @@
 ***
 ## Research Questions
 
-* How does the public react to reports of female gamer harassment?
-* How does the public react to reports of "doxxing"?
+* How does the public react to... 
+   * reports of female gamer harassment?
+   * reports of "doxxing"?
+   * reports of "revenge porn"?
 
 
