@@ -6,7 +6,7 @@
 
 3. [Data Collection](https://github.com/whokilledkenney/info-ethics-semester-project/wiki/Project-Proposal#data-collection)
 
-4. Data analysis
+4. Data Analysis
 
 
 ***
