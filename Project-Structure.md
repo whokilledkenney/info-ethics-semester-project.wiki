@@ -17,4 +17,15 @@
    * reports of "doxxing"?
    * reports of "revenge porn"?
 
+* What do these public reactions say about the issue? (i.e. Do people take it seriously? Who is most affected by it?)
+
+* What are the policy/practical implications of these reactions?
+
+## Variables
+
+* Comments
+   * news articles/reports
+   * Twitter
+   * Facebook
+   * Youtube
 
